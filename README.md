@@ -16,7 +16,7 @@ I work on cloud infrastructure, DevOps operations, and deployment automation, wi
 ## 👨‍💻 About Me
 
 - ☁️ Cloud & DevOps Engineer with approximately **2 years of experience** in infrastructure operations, cloud administration, and deployment engineering.
-- 🏢 Currently working at **Cognizant**, supporting the **Lineage Logistics** client.
+- 🏢 Currently working at **Cognizant**.
 - 🖥️ Started with Linux and Windows server administration, supporting **1,500+ cloud and on-premises servers** across test and production environments.
 - 🔧 Working across cloud infrastructure, CI/CD, Infrastructure as Code, containerization, Kubernetes, monitoring, and operational automation.
 - 🔄 Interested in building reliable, scalable, secure, and repeatable infrastructure workflows.
@@ -25,8 +25,7 @@ I work on cloud infrastructure, DevOps operations, and deployment automation, wi
 
 ## 💼 Experience
 
-### Cloud & DevOps Engineer — Cognizant Technology Solutions
-**Client: Lineage Logistics | December 2024 – Present**
+### Cloud & DevOps Engineer — Cognizant Technology Solutions | **__December 2024 – Present__**
 
 Working across enterprise infrastructure operations and cloud/DevOps engineering, with responsibilities that include:
 
@@ -125,9 +124,9 @@ A collection of practical labs and notes covering cloud infrastructure, containe
 
 ## 🎓 Education
 
-- **Degree:**  KKR 
-- **Institution:** [Add your college or university]
-- **Graduation year:** [Add your graduation year]
+- **Degree:**  Bachelor's of Technology
+- **Institution:** KKR & KSR Institute Of Technology And Sciences
+- **Graduation year:** 2024
 
 
 ## 🌐 Portfolio & Contact
